@@ -26,7 +26,7 @@
     <PackageVersion Include="Microsoft.CodeAnalysis.Analyzers" Version="5.12.0" />
     <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net40" Version="1.0.3" />
     <PackageVersion Include="PropertyChanging.Fody" Version="1.31.0" />
-    <PackageVersion Include="Verify.ICSharpCode.Decompiler" Version="3.4.1" />
+    <PackageVersion Include="Verify.ICSharpCode.Decompiler" Version="3.6.0" />
     <!-- the TUnit metapackage is not used since it brings in a Mono.Cecil that conflicts with the Cecil used by Fody -->
     <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="11.0.0" />
     <PackageVersion Include="TUnit.Core" Version="1.87.12" />
