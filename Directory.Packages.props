@@ -23,7 +23,7 @@
          version actually compiled into the analyzer so that cannot happen by accident. -->
     <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="4.11.0" Pinned="true" />
     <PackageVersion Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="4.11.0" Pinned="true" />
-    <PackageVersion Include="Microsoft.CodeAnalysis.Analyzers" Version="5.12.0" />
+    <PackageVersion Include="Microsoft.CodeAnalysis.Analyzers" Version="5.13.0" />
     <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net40" Version="1.0.3" />
     <PackageVersion Include="PropertyChanging.Fody" Version="1.31.0" />
     <PackageVersion Include="Verify.ICSharpCode.Decompiler" Version="3.6.0" />
@@ -32,6 +32,6 @@
     <PackageVersion Include="TUnit.Core" Version="1.94.1" />
     <PackageVersion Include="TUnit.Assertions" Version="1.94.1" />
     <PackageVersion Include="TUnit.Engine" Version="1.94.1" />
-    <PackageVersion Include="Verify.TUnit" Version="33.9.0" />
+    <PackageVersion Include="Verify.TUnit" Version="33.9.1" />
   </ItemGroup>
 </Project>
